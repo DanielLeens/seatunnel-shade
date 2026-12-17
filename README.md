@@ -29,7 +29,7 @@ Release and consumer examples below use the published 3.0.1 baseline.
 ## Build
 
 Builds from `main` use the `3.0.2-SNAPSHOT` shade suffix.
-With this update, the snapshot build of `seatunnel-shade-hazelcast` uses Hazelcast 5.3.5 (`5.3.5-3.0.2-SNAPSHOT`).
+With this update, the snapshot build of `seatunnel-shade-hazelcast` uses Hazelcast 5.3.5 (`5.3.5-3.0.2-SNAPSHOT`). Use Java 11 or later for the Hazelcast 5.3 runtime.
 
 ```bash
 # Full build (skip tests, skip RAT license check)
